@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "65 By ANT",
-  "description": "This dataset comprises EEG recordings from 65 participants undergoing calibrated laser pain stimulation with concurrent pain ratings. Participants received 30 laser stimuli at individually-determined pain-inducing intensities and provided verbal pain intensity ratings on a 0-10 scale. The study investigates the neural correlates of pain perception and subjective pain rating behavior through synchronized electrophysiological and behavioral measurements.",
-  "methods_description": "Participants underwent a calibration phase to identify laser stimulation intensity corresponding to a pain rating of 7, followed by 30 experimental trials of laser stimulation at the calibrated intensity. After each stimulus, participants provided verbal pain ratings on a scale from 0 (no sensation) to 10 (unbearable pain). Participants were instructed to maintain fixation on a crosshair display with eyes open. Intertrial intervals were randomized at approximately 5 seconds following pain rating responses. Laser markers are delayed by 100ms relative to stimulus delivery.",
+  "description": "EEG dataset recorded from participants receiving laser stimulation and verbally rating the resulting pain intensity. After an initial calibration to find the energy level producing an average rating of 7, each participant received 30 laser stimuli and rated each one on a 0-10 scale, from no sensation to unbearable pain.",
+  "methods_description": "Laser stimulus intensity was calibrated per participant to an average pain rating of 7. Each participant then received 30 laser stimuli while fixating on a crosshair with eyes open. After each stimulus there was a five-second pause, followed by a verbal pain rating on a 0-10 scale. The next trial began about 5 seconds after the rating. All laser event markers are delayed by 100 ms.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -20,33 +20,25 @@
       "term": "EEG"
     },
     {
-      "term": "Pain Perception",
+      "term": "Pain",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058748"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
       "term": "laser stimulation"
     },
     {
-      "term": "Nociception",
+      "term": "Pain Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D059225"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058748"
     },
     {
-      "term": "subjective pain rating"
-    },
-    {
-      "term": "electrophysiology"
+      "term": "pain rating"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on005291",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005291",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -59,6 +51,11 @@
       "identifier": "10.18112/openneuro.ds005291.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005291",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_specific": "EEG Dataset",
@@ -66,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "44.7 GB (583 files)"
+    "41.61 GB (583 files)"
   ],
   "formats": [
     ".eeg",
